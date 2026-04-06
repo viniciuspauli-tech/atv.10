@@ -9,18 +9,29 @@
 
     <form action="formadocao">
         <label for="nome">nome:</label>
-
-
-
-
-
-
-
+        <input type="text" id="nome" placeholder="digite seu nome">
+        <br>
+        <label for="email">email:</label>
+        <input type="text" id="email" placeholder="digite seu email">
+        <br>
+        <label for="moradia">moradia</label>
+        <select name="moradia" id="moradia">
+            <option value="">Selecione</option>
+            <option value="casa">Casa</option>
+            <option value="apartamento">Apartamento</option>
+            </select>
+            <br>
+            <label for="quintal">Possui quintal?</label>
+            <br>
+            <input type="radio" name="quintal" value="sim">sim
+            <input type="radio" name="quintal" value="nao">não
+            <br>
+            <button type="submit">enviar</button>
 
     </form>
+    <div id="resultado"></div>
 
-
-
+    <script src="script.js"></script>
 
 
 
